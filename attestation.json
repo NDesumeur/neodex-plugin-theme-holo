@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.themeholo",
+  "repo": "NDesumeur/neodex-plugin-theme-holo",
+  "version": "1.0.0",
+  "sha256": "de198f985309f6c2875be11b40a7dc077b9955f6e08362eaee7c0bf909bbaa6d",
+  "approvedAt": "2026-11-22T19:05:25.624Z",
+  "neobase": ">=4.1.0",
+  "signature": "BAEDrfACSggCN/y3JgwsnOj9mGPCuKWsNpFH742KXsaJ9pScdLqAIrYrHQ07zFRZsmfhggbVaWxXUMEL3Az8Dw=="
+}
