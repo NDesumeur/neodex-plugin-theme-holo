@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themeholo",
+  "name": "Thème Hologramme",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Des reflets irisés qui changent de couleur : cadres arc-en-ciel, titre holographique qui ondule. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "holo",
+      "name": "Hologramme",
+      "style": "holo",
+      "hue": 260,
+      "sat": 30,
+      "accent": "#f7a8ff",
+      "light": "#9df7e5",
+      "third": "#a8c8ff",
+      "lift": 1.4,
+      "about": "Des reflets irisés qui changent de couleur : cadres arc-en-ciel, titre holographique qui ondule."
+    }
+  ]
+}
