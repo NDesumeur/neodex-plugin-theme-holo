@@ -1,7 +1,7 @@
 {
   "id": "neodex.themeholo",
   "name": "Thème Hologramme",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#9df7e5",
       "third": "#a8c8ff",
       "lift": 1.4,
-      "about": "Des reflets irisés qui changent de couleur : cadres arc-en-ciel, titre holographique qui ondule."
+      "about": "Des reflets irisés qui changent de couleur : cadres arc-en-ciel, titre holographique qui ondule.",
+      "css": "holo.css",
+      "taskbar": "holo-barre.css"
     }
   ]
 }
