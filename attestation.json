@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themeholo",
   "repo": "NDesumeur/neodex-plugin-theme-holo",
-  "version": "1.0.0",
-  "sha256": "de198f985309f6c2875be11b40a7dc077b9955f6e08362eaee7c0bf909bbaa6d",
-  "approvedAt": "2026-11-22T19:05:25.624Z",
+  "version": "1.1.0",
+  "sha256": "33558c7ca5f8b1777b0bfe15a62d195a6b3ea4a302185d202cd1f18805ccb799",
+  "approvedAt": "2026-12-25T02:28:41.746Z",
   "neobase": ">=4.1.0",
-  "signature": "BAEDrfACSggCN/y3JgwsnOj9mGPCuKWsNpFH742KXsaJ9pScdLqAIrYrHQ07zFRZsmfhggbVaWxXUMEL3Az8Dw=="
+  "signature": "hrCRKAVoIq9w18G9QxMfVYBsbzBV5dXvhMnhR7uogMrrVev2fmIZB4FxZnX6I3iydeguhScQf7zWFpzBQiAEDw=="
 }
